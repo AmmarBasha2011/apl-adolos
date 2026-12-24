@@ -1,0 +1,20 @@
+{
+  "name": "adolos",
+  "package": "adolos",
+  "version": "1.0.0",
+  "title": "مكتبة adolos للغة APL",
+  "description": "مكتبة adolos للغة APL. كلمات عربية للغة APL تلف حزمة adolos.",
+  "entry": "adolos_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adolos"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adolos"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adolos"
+}
